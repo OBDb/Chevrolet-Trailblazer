@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TRAILBLAZER_THROTTLE_POS_CALC_V2: 3.52941
   response: '7E80462281009'
+- expected_values:
+    TRAILBLAZER_THROTTLE_POS_CALC_V2: 10.19608
+  response: 7E8046228101A
